@@ -1,42 +1,63 @@
 <p align="center">
-  <img src="assets/banner.webp" alt="ZeroHub" width="900">
+  <img src="assets/banner.png" alt="ZeroHub — Feito para libertar, nunca limitar." width="960">
 </p>
 
 # ZeroHub
 
-**Feito para libertar, nunca limitar.**
+O **ZeroHub** é um aplicativo desktop para Windows com foco em quem joga **PokeIdle** e acompanha canais na Twitch e na Kick. Ele reúne contas, sessões e ferramentas do jogo em uma janela, com uma visão geral do que está ativo.
 
-Aplicativo desktop gratuito para Windows que reúne sessões de jogos, ferramentas do PokeIdle e integrações com Twitch e Kick. O ZeroHub é mantido por contribuições voluntárias. Todos os usuários têm acesso aos mesmos recursos.
+O app é gratuito, mantido por contribuições voluntárias. Todos os usuários têm acesso aos mesmos recursos. Este repositório apresenta o produto e será usado para distribuir as versões públicas. O código-fonte é proprietário.
 
-## O que você pode fazer
+## PokeIdle no ZeroHub
 
-- **Sessões:** organize várias contas de jogos em uma janela e acompanhe a conexão e o consumo de recursos.
-- **Hunt:** compare previsões de XP, ouro e outras métricas. A coroa identifica a melhor opção comparável na métrica selecionada.
-- **Automações:** ajuste Auto Captura, Auto Equipar e rotinas diárias por conta.
-- **Twitch e Kick:** acompanhe canais, filas, metas e o histórico de pontos.
-- **Aparência:** escolha entre Escuro, AMOLED e Midnight Blue.
+| Recurso | O que você pode fazer |
+| --- | --- |
+| **Contas e sessões** | Organizar várias contas, acompanhar quais estão conectadas e alternar entre sessões. |
+| **Hunt** | Comparar previsões por XP/h, ouro/h, shiny ou fragmentos. Os percentuais usam a previsão da hunt atual como referência. A coroa indica a melhor opção comparável na métrica escolhida. |
+| **Auto Captura** | Configurar intervalo de arremesso, prioridade para shiny e regras de uso da melhor pokébola. |
+| **Auto Equipar** | Consultar a equipe e o Depot, escolher critérios de PvE ou PvP e decidir se o app sugere ou aplica trocas. É possível manter Pokémon fixos na equipe. |
+| **Rotinas diárias** | Configurar Auto Prey e o resgate do Passe de Batalha nas contas selecionadas. |
+| **PvP** | Consultar formações, posicionamento, Tier List e passivas. |
+| **Mercado** | Configurar regras do Sniper e da reposição automática separadamente, com escopo por conta. |
 
-## Por dentro do app
+O seletor de contas indica onde um ajuste de automação será aplicado. As regras do jogo e de cada plataforma integrada continuam valendo.
 
-As imagens mostram o ZeroHub com um perfil de demonstração.
+## Por que o ZeroHub pede cadastro?
 
-![Início do ZeroHub com os painéis de contas, recursos e farming](assets/inicio.png)
+A **conta ZeroHub** é usada para entrar no aplicativo e administrar as sessões do próprio ZeroHub. Na tela de entrada, você pode criar uma conta ou entrar com nome de usuário ou e-mail. No Perfil, pode consultar dispositivos e sessões e encerrar o acesso em outros dispositivos.
+
+A conta ZeroHub é separada das contas do **PokeIdle, Twitch e Kick**. Cada integração mantém seu próprio acesso. O cadastro é gratuito.
+
+![Tela de entrada do ZeroHub com acesso à criação de conta](assets/entrada.png)
+
+## O que aparece no Início
+
+Depois de entrar, o **Início** mostra um painel com as contas ativas, o estado das sessões, o monitor de CPU e memória e um resumo de Twitch e Kick. Os atalhos do painel levam a contas, lives, extensões e atividades.
+
+![Tela Início com resumo de contas, monitor de recursos e farming](assets/inicio.png)
+
+## Twitch, Kick e aparência
+
+As áreas de **Twitch** e **Kick** reúnem canais, lives em reprodução, metas e histórico de pontos. Em **Aparência**, você pode escolher entre Escuro, AMOLED e Midnight Blue.
 
 | Automações | Aparência |
 | --- | --- |
-| ![Auto Equipar com submenu lateral](assets/automacoes.png) | ![Temas disponíveis](assets/aparencia.png) |
+| ![Auto Equipar e o submenu de Automações](assets/automacoes.png) | ![Temas Escuro, AMOLED e Midnight Blue](assets/aparencia.png) |
 
-[Veja também a tela Sobre o ZeroHub](assets/sobre.png)
-
-## Disponibilidade
-
-A distribuição pública para Windows está em preparação. Os instaladores e as notas de versão ficarão em [Releases](../../releases) após o lançamento.
-
-Este repositório reúne materiais de apresentação e distribuição. O código-fonte do ZeroHub é proprietário.
+As capturas foram feitas com um perfil de demonstração.
 
 ## Privacidade
 
-A conta ZeroHub usa um serviço de autenticação e tem seus próprios dados de cadastro e sessão. O app também mantém dados de uso local do dispositivo, inclusive para o funcionamento das integrações. Essas categorias são diferentes.
+- **Conta ZeroHub.** O aplicativo utiliza um serviço de autenticação para cadastro e acesso. O Perfil oferece um comando para copiar os dados retornados pela exportação da conta em JSON.
+- **Sessões das plataformas.** O app mantém dados locais das integrações, como cookies, caches e sessões. A limpeza pode apagar esses dados e exigir um novo login nas plataformas. O aplicativo mostra o alcance da limpeza antes da confirmação.
+- **Preferências, telemetria e diagnósticos.** São categorias distintas dos dados de login. A documentação de privacidade do lançamento detalhará quais dados ficam no dispositivo, o que é enviado, para qual finalidade e quais controles estão disponíveis. A revisão do serviço ainda está em andamento.
 
-A política de privacidade do ZeroHub será publicada antes do lançamento. Ela detalhará o tratamento dos dados de conta, das sessões integradas, das preferências, da telemetria e dos diagnósticos. As informações de coleta e envio de cada categoria estão em revisão.
+## Segurança
 
+O ZeroHub usa o armazenamento seguro do Electron para proteger o token de sessão da conta ZeroHub salvo no dispositivo. Alterar senha, encerrar sessões e limpar os dados locais exige confirmação no app. Para atualizar, o cliente verifica a assinatura do manifesto e confere se o instalador corresponde ao arquivo autorizado.
+
+## Próximas versões
+
+O foco é concluir a primeira distribuição para Windows e validar a atualização pelo GitHub Releases. As próximas versões devem trazer correções, melhorias de desempenho e refinamentos nas integrações e na interface. Funcionalidades e mudanças confirmadas serão registradas nas notas da versão correspondente.
+
+O instalador ainda está em preparação. Quando o lançamento estiver disponível, os downloads e as notas ficarão em [GitHub Releases](../../releases).
