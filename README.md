@@ -4,9 +4,18 @@
 
 # ZeroHub
 
-O **ZeroHub** é um aplicativo desktop para Windows com foco em quem joga **PokeIdle** e acompanha canais na Twitch e na Kick. Ele reúne contas, sessões e ferramentas do jogo em uma janela, com uma visão geral do que está ativo.
+O **ZeroHub** é um aplicativo desktop para **Windows e Linux** com foco em quem joga **PokeIdle** e acompanha canais na Twitch e na Kick. Ele reúne contas, sessões e ferramentas do jogo em uma janela, com uma visão geral do que está ativo.
 
-O app é gratuito, mantido por contribuições voluntárias. Todos os usuários têm acesso aos mesmos recursos. Este repositório apresenta o produto e será usado para distribuir as versões públicas. O código-fonte é proprietário.
+O app é gratuito, mantido por contribuições voluntárias. Todos os usuários têm acesso aos mesmos recursos. Este repositório apresenta o produto e distribui as versões públicas. O código-fonte é proprietário.
+
+## Download (ZeroHub 2.0.0)
+
+| Plataforma | Arquivo | Download direto |
+| --- | --- | --- |
+| **Windows (64-bit)** | Instalador oficial | [**Baixar para Windows (`ZeroHub-Setup.exe`)**](https://github.com/trickmotion/ZeroHub/releases/download/v2.0.0/ZeroHub-Setup.exe) |
+| **Linux (x86_64)** | AppImage portátil | [**Baixar para Linux (`ZeroHub-2.0.0-linux-x86_64.AppImage`)**](https://github.com/trickmotion/ZeroHub/releases/download/v2.0.0/ZeroHub-2.0.0-linux-x86_64.AppImage) |
+
+> **Linux:** após baixar, dê permissão de execução com `chmod +x ZeroHub-2.0.0-linux-x86_64.AppImage` e execute `./ZeroHub-2.0.0-linux-x86_64.AppImage`. Todas as notas e versões ficam em [GitHub Releases](https://github.com/trickmotion/ZeroHub/releases/latest).
 
 ## PokeIdle no ZeroHub
 
