@@ -70,4 +70,9 @@ O ZeroHub usa o armazenamento seguro do Electron para proteger o token de sessã
 
 ## Download e próximas versões
 
-O **ZeroHub 2.0.0** está disponível para **Windows** (`ZeroHub-Setup.exe`) e **Linux x86_64** (`ZeroHub-2.0.0-linux-x86_64.AppImage`) em [GitHub Releases](https://github.com/trickmotion/ZeroHub/releases/latest), com atualização automática integrada para ambas as plataformas. As próximas versões trarão correções, melhorias de desempenho e refinamentos nas integrações e na interface.
+| Plataforma | Download direto |
+| --- | --- |
+| **Windows (64-bit)** | [**Baixar ZeroHub-Setup.exe (v2.0.0)**](https://github.com/trickmotion/ZeroHub/releases/download/v2.0.0/ZeroHub-Setup.exe) |
+| **Linux (x86_64 AppImage)** | [**Baixar ZeroHub-2.0.0-linux-x86_64.AppImage**](https://github.com/trickmotion/ZeroHub/releases/download/v2.0.0/ZeroHub-2.0.0-linux-x86_64.AppImage) |
+
+Todas as versões e notas de lançamento ficam em [GitHub Releases](https://github.com/trickmotion/ZeroHub/releases/latest), com atualização automática integrada para Windows e Linux.
