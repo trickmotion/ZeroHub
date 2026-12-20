@@ -8,14 +8,18 @@ O **ZeroHub** é um aplicativo desktop para **Windows e Linux** com foco em quem
 
 O app é gratuito, mantido por contribuições voluntárias. Todos os usuários têm acesso aos mesmos recursos. Este repositório apresenta o produto e distribui as versões públicas. O código-fonte é proprietário.
 
-## Download (ZeroHub 2.0.0)
+## Baixar a versão mais recente
 
-| Plataforma | Arquivo | Download direto |
-| --- | --- | --- |
-| **Windows (64-bit)** | Instalador oficial | [**Baixar para Windows (`ZeroHub-Setup.exe`)**](https://github.com/trickmotion/ZeroHub/releases/download/v2.0.0/ZeroHub-Setup.exe) |
-| **Linux (x86_64)** | AppImage portátil | [**Baixar para Linux (`ZeroHub-2.0.0-linux-x86_64.AppImage`)**](https://github.com/trickmotion/ZeroHub/releases/download/v2.0.0/ZeroHub-2.0.0-linux-x86_64.AppImage) |
+| Plataforma | Download |
+| --- | --- |
+| **Windows x64** | [Baixar ZeroHub-Setup.exe](https://github.com/trickmotion/ZeroHub/releases/latest/download/ZeroHub-Setup.exe) |
+| **Linux x86_64** | [Abrir a Release mais recente e baixar o AppImage](https://github.com/trickmotion/ZeroHub/releases/latest) |
 
-> **Linux:** após baixar, dê permissão de execução com `chmod +x ZeroHub-2.0.0-linux-x86_64.AppImage` e execute `./ZeroHub-2.0.0-linux-x86_64.AppImage`. Todas as notas e versões ficam em [GitHub Releases](https://github.com/trickmotion/ZeroHub/releases/latest).
+**Para atualizar no Windows:** feche o ZeroHub, inclusive na bandeja, e use o instalador atual sobre a instalação existente, sem desinstalar. No Linux, dê permissão de execução ao AppImage baixado e abra o novo arquivo.
+
+**Se você está na 2.0.0 ou 2.0.1**, faça essa atualização manual uma vez. O aplicativo avisa sobre novas versões a partir da 2.0.2.
+
+A desinstalação preserva o perfil local, incluindo sessões e configurações. Por isso, ao reinstalar no mesmo usuário do sistema, o ZeroHub pode abrir com a conta já conectada. Para encerrar o acesso, saia da conta no aplicativo antes de desinstalar.
 
 ## PokeIdle no ZeroHub
 
@@ -76,12 +80,3 @@ Esta descrição cobre os fluxos identificados no cliente desktop 2.0.0. A anál
 ## Segurança
 
 O ZeroHub usa o armazenamento seguro do Electron para proteger o token de sessão da conta ZeroHub salvo no dispositivo. Alterar senha, encerrar sessões e limpar os dados locais exige confirmação no app. Para atualizar, o cliente verifica a assinatura do manifesto e confere se o instalador corresponde ao arquivo autorizado.
-
-## Download e próximas versões
-
-| Plataforma | Download direto |
-| --- | --- |
-| **Windows (64-bit)** | [**Baixar ZeroHub-Setup.exe (v2.0.0)**](https://github.com/trickmotion/ZeroHub/releases/download/v2.0.0/ZeroHub-Setup.exe) |
-| **Linux (x86_64 AppImage)** | [**Baixar ZeroHub-2.0.0-linux-x86_64.AppImage**](https://github.com/trickmotion/ZeroHub/releases/download/v2.0.0/ZeroHub-2.0.0-linux-x86_64.AppImage) |
-
-Todas as versões e notas de lançamento ficam em [GitHub Releases](https://github.com/trickmotion/ZeroHub/releases/latest), com atualização automática integrada para Windows e Linux.
