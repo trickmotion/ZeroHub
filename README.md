@@ -30,21 +30,11 @@ A conta ZeroHub é separada das contas do **PokeIdle, Twitch e Kick**. Cada inte
 
 ![Tela de entrada do ZeroHub com acesso à criação de conta](assets/entrada.png)
 
-## O que aparece no Início
+## Desempenho e memória RAM
 
-Depois de entrar, o **Início** mostra um painel com as contas ativas, o estado das sessões, o monitor de CPU e memória e um resumo de Twitch e Kick. Os atalhos do painel levam a contas, lives, extensões e atividades.
+O cenário de referência do **ZeroHub 2.0.0** é rodar **quatro contas do PokeIdle e oito streams da Twitch e/ou da Kick ao mesmo tempo**. Oito streams é a carga escolhida para a comparação, não um limite total do aplicativo. O ZeroHub pode operar com mais streams. A capacidade depende do hardware, da qualidade de reprodução e das configurações usadas.
 
-![Tela Início com resumo de contas, monitor de recursos e farming](assets/inicio.png)
-
-## Twitch, Kick e aparência
-
-As áreas de **Twitch** e **Kick** reúnem canais, lives em reprodução, metas e histórico de pontos. Em **Aparência**, você pode escolher entre Escuro, AMOLED e Midnight Blue.
-
-| Automações | Aparência |
-| --- | --- |
-| ![Auto Equipar e o submenu de Automações](assets/automacoes.png) | ![Temas Escuro, AMOLED e Midnight Blue](assets/aparencia.png) |
-
-As capturas foram feitas com um perfil de demonstração.
+O painel de recursos do app ajuda a acompanhar a memória usada pelo ZeroHub e por suas integrações. Para a medição de lançamento, vamos registrar o consumo com as quatro contas conectadas e as oito streams efetivamente em reprodução, informando hardware, duração do teste, modos de execução e valores de RAM. Ainda não há um resultado publicado para esse cenário.
 
 ## Privacidade
 
@@ -67,6 +57,6 @@ O ZeroHub usa o armazenamento seguro do Electron para proteger o token de sessã
 
 ## Próximas versões
 
-O foco é concluir a primeira distribuição para Windows e validar a atualização pelo GitHub Releases. As próximas versões devem trazer correções, melhorias de desempenho e refinamentos nas integrações e na interface. Funcionalidades e mudanças confirmadas serão registradas nas notas da versão correspondente.
+O foco é concluir a distribuição do ZeroHub 2.0.0 para Windows e validar a atualização pelo GitHub Releases. As próximas versões devem trazer correções, melhorias de desempenho e refinamentos nas integrações e na interface. Funcionalidades e mudanças confirmadas serão registradas nas notas da versão correspondente.
 
 O instalador ainda está em preparação. Quando o lançamento estiver disponível, os downloads e as notas ficarão em [GitHub Releases](../../releases).
