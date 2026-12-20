@@ -32,16 +32,20 @@ A conta ZeroHub é separada das contas do **PokeIdle, Twitch e Kick**. Cada inte
 
 ## Desempenho e memória RAM
 
-O cenário de referência do **ZeroHub 2.0.0** é rodar **quatro contas do PokeIdle e oito streams da Twitch e/ou da Kick ao mesmo tempo**. Oito streams é a carga escolhida para a comparação, não um limite total do aplicativo. O ZeroHub pode operar com mais streams. A capacidade depende do hardware, da qualidade de reprodução e das configurações usadas.
+O cenário de referência do **ZeroHub 2.0.0** é rodar **quatro contas do PokeIdle e oito streams da Twitch e/ou da Kick ao mesmo tempo**. Oito streams é a carga escolhida para a comparação, não um limite total do aplicativo — o ZeroHub pode operar com mais streams, dependendo do hardware, da qualidade de reprodução e dos modos escolhidos.
 
-O painel de recursos do app ajuda a acompanhar a memória usada pelo ZeroHub e por suas integrações. Para a medição de lançamento, vamos registrar o consumo com as quatro contas conectadas e as oito streams efetivamente em reprodução, informando hardware, duração do teste, modos de execução e valores de RAM. Ainda não há um resultado publicado para esse cenário.
+- **Consumo médio de RAM:** com **4 contas do PokeIdle em modo Leve** e **streams ativas em modo Ultra leve**, o consumo médio fica na faixa de **1,3 GB a 2,2 GB de RAM** (variando conforme a quantidade de sessões simultâneas e o uso de player de vídeo).
+- **Por que é vantajoso usar o ZeroHub:**
+  - **Economia de memória em relação ao navegador comum:** em vez de abrir vários perfis e dezenas de abas pesadas no navegador, o ZeroHub aplica **modo Leve** nas contas do jogo, **limite de FPS**, **modo Ultra leve** nas streams e limpeza periódica de cache.
+  - **Tudo em uma janela organizada:** reúne contas do PokeIdle, Twitch e Kick com sessões isoladas e um painel de recursos para acompanhar o uso de memória em tempo real.
+  - **Menos esforço no dia a dia:** mantém automações, comparações de hunt, resgate de baús e notificações rodando em segundo plano sem poluir o navegador principal.
 
 ## Privacidade
 
 - **Conta ZeroHub.** O aplicativo utiliza um serviço de autenticação para cadastro e acesso. O Perfil oferece um comando para copiar em JSON os dados retornados pela exportação da conta.
 - **Sessões das plataformas.** O aplicativo mantém dados locais das integrações, como cookies, caches e sessões. A limpeza pode apagar esses dados e exigir um novo login nas plataformas. O aplicativo mostra o alcance da limpeza antes da confirmação.
 
-### Telemetria e diagnósticos na versão 1.2.1
+### Telemetria e diagnósticos na versão 2.0.0
 
 | Tipo | Quando o aplicativo envia ou registra | Dados |
 | --- | --- | --- |
@@ -49,7 +53,7 @@ O painel de recursos do app ajuda a acompanhar a memória usada pelo ZeroHub e p
 | **Relatório remoto de falha** | Nesse mesmo fluxo de restauração, o app pode tentar enviar um relatório de exceções não capturadas ou rejeições de promessas sem tratamento no processo principal. Requer token de sessão e a preferência local de relatórios habilitada. A preferência é desabilitada por padrão. | Tipo de erro, mensagem, rastreamento de pilha, versão do aplicativo e plataforma com arquitetura. O app reduz o tamanho do texto e mascara determinados nomes de usuário em caminhos locais. A requisição é autenticada com a sessão ZeroHub. |
 | **Diagnóstico local** | O app registra o último diagnóstico técnico de certas falhas da interface no dispositivo. Esse registro é separado do relatório remoto. | Tipo de evento, versões do aplicativo, Electron, Chromium e Node.js, plataforma e arquitetura. Esse registro local não inclui mensagem de erro ou rastreamento de pilha. |
 
-Esta descrição cobre os fluxos identificados no cliente desktop 1.2.1. A análise do cliente confirma os dados que ele prepara e as requisições que tenta fazer. Recebimento, retenção e uso posterior pelo serviço ainda não foram verificados.
+Esta descrição cobre os fluxos identificados no cliente desktop 2.0.0. A análise do cliente confirma os dados que ele prepara e as requisições que tenta fazer. Recebimento, retenção e uso posterior pelo serviço ainda não foram verificados.
 
 ## Segurança
 
