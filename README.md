@@ -68,8 +68,6 @@ Esta descrição cobre os fluxos identificados no cliente desktop 2.0.0. A anál
 
 O ZeroHub usa o armazenamento seguro do Electron para proteger o token de sessão da conta ZeroHub salvo no dispositivo. Alterar senha, encerrar sessões e limpar os dados locais exige confirmação no app. Para atualizar, o cliente verifica a assinatura do manifesto e confere se o instalador corresponde ao arquivo autorizado.
 
-## Próximas versões
+## Download e próximas versões
 
-O foco é concluir a distribuição do ZeroHub 2.0.0 para Windows e validar a atualização pelo GitHub Releases. As próximas versões devem trazer correções, melhorias de desempenho e refinamentos nas integrações e na interface. Funcionalidades e mudanças confirmadas serão registradas nas notas da versão correspondente.
-
-O instalador ainda está em preparação. Quando o lançamento estiver disponível, os downloads e as notas ficarão em [GitHub Releases](../../releases).
+O **ZeroHub 2.0.0** está disponível para **Windows** (`ZeroHub-Setup.exe`) e **Linux x86_64** (`ZeroHub-2.0.0-linux-x86_64.AppImage`) em [GitHub Releases](https://github.com/trickmotion/ZeroHub/releases/latest), com atualização automática integrada para ambas as plataformas. As próximas versões trarão correções, melhorias de desempenho e refinamentos nas integrações e na interface.
