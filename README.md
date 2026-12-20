@@ -17,7 +17,7 @@ O app é gratuito, mantido por contribuições voluntárias. Todos os usuários 
 
 **Para atualizar no Windows:** feche o ZeroHub, inclusive na bandeja, e use o instalador atual sobre a instalação existente, sem desinstalar. No Linux, dê permissão de execução ao AppImage baixado e abra o novo arquivo.
 
-**Se você está na 2.0.0 ou 2.0.1**, faça essa atualização manual uma vez. O aplicativo avisa sobre novas versões a partir da 2.0.2.
+**Se você está na 2.0.0 ou 2.0.1**, faça essa atualização manual uma vez. O aplicativo avisa sobre novas versões a partir da 2.0.2. Se o Setup 2.0.2 oferecer apenas **Abrir ZeroHub**, feche o aplicativo por completo e execute `.ZeroHub-Setup.exe /SILENT` no PowerShell, na pasta onde o arquivo foi baixado.
 
 A desinstalação preserva o perfil local, incluindo sessões e configurações. Por isso, ao reinstalar no mesmo usuário do sistema, o ZeroHub pode abrir com a conta já conectada. Para encerrar o acesso, saia da conta no aplicativo antes de desinstalar.
 
