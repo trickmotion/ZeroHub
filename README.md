@@ -48,9 +48,18 @@ As capturas foram feitas com um perfil de demonstração.
 
 ## Privacidade
 
-- **Conta ZeroHub.** O aplicativo utiliza um serviço de autenticação para cadastro e acesso. O Perfil oferece um comando para copiar os dados retornados pela exportação da conta em JSON.
-- **Sessões das plataformas.** O app mantém dados locais das integrações, como cookies, caches e sessões. A limpeza pode apagar esses dados e exigir um novo login nas plataformas. O aplicativo mostra o alcance da limpeza antes da confirmação.
-- **Preferências, telemetria e diagnósticos.** São categorias distintas dos dados de login. A documentação de privacidade do lançamento detalhará quais dados ficam no dispositivo, o que é enviado, para qual finalidade e quais controles estão disponíveis. A revisão do serviço ainda está em andamento.
+- **Conta ZeroHub.** O aplicativo utiliza um serviço de autenticação para cadastro e acesso. O Perfil oferece um comando para copiar em JSON os dados retornados pela exportação da conta.
+- **Sessões das plataformas.** O aplicativo mantém dados locais das integrações, como cookies, caches e sessões. A limpeza pode apagar esses dados e exigir um novo login nas plataformas. O aplicativo mostra o alcance da limpeza antes da confirmação.
+
+### Telemetria e diagnósticos na versão 1.2.1
+
+| Tipo | Quando o aplicativo envia ou registra | Dados |
+| --- | --- | --- |
+| **Sinal de atividade da sessão** | Ao iniciar e restaurar com sucesso uma sessão ZeroHub de uma conta com cadastro concluído. O app tenta enviá-lo novamente a cada quatro minutos enquanto houver token de sessão. | Versão do aplicativo e plataforma com arquitetura, por exemplo `win32-x64`. A requisição é autenticada com a sessão ZeroHub. |
+| **Relatório remoto de falha** | Nesse mesmo fluxo de restauração, o app pode tentar enviar um relatório de exceções não capturadas ou rejeições de promessas sem tratamento no processo principal. Requer token de sessão e a preferência local de relatórios habilitada. A preferência é desabilitada por padrão. | Tipo de erro, mensagem, rastreamento de pilha, versão do aplicativo e plataforma com arquitetura. O app reduz o tamanho do texto e mascara determinados nomes de usuário em caminhos locais. A requisição é autenticada com a sessão ZeroHub. |
+| **Diagnóstico local** | O app registra o último diagnóstico técnico de certas falhas da interface no dispositivo. Esse registro é separado do relatório remoto. | Tipo de evento, versões do aplicativo, Electron, Chromium e Node.js, plataforma e arquitetura. Esse registro local não inclui mensagem de erro ou rastreamento de pilha. |
+
+Esta descrição cobre os fluxos identificados no cliente desktop 1.2.1. A análise do cliente confirma os dados que ele prepara e as requisições que tenta fazer. Recebimento, retenção e uso posterior pelo serviço ainda não foram verificados.
 
 ## Segurança
 
