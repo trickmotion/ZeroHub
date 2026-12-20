@@ -32,13 +32,22 @@ A conta ZeroHub é separada das contas do **PokeIdle, Twitch e Kick**. Cada inte
 
 ## Desempenho e memória RAM
 
-O cenário de referência do **ZeroHub 2.0.0** é rodar **quatro contas do PokeIdle e oito streams da Twitch e/ou da Kick ao mesmo tempo**. Oito streams é a carga escolhida para a comparação, não um limite total do aplicativo — o ZeroHub pode operar com mais streams, dependendo do hardware, da qualidade de reprodução e dos modos escolhidos.
+O **ZeroHub 2.0.0** foi pensado para rodar múltiplas contas do **PokeIdle** e várias streams da **Twitch** e da **Kick** ao mesmo tempo com baixo impacto na memória. Em um cenário real com **4 contas do PokeIdle em modo Leve + 8 lives na Twitch + 8 lives na Kick (16 lives simultâneas em modo Ultra leve)**, a média de consumo fica distribuída assim:
 
-- **Consumo médio de RAM:** com **4 contas do PokeIdle em modo Leve** e **streams ativas em modo Ultra leve**, o consumo médio fica na faixa de **1,3 GB a 2,2 GB de RAM** (variando conforme a quantidade de sessões simultâneas e o uso de player de vídeo).
-- **Por que é vantajoso usar o ZeroHub:**
-  - **Economia de memória em relação ao navegador comum:** em vez de abrir vários perfis e dezenas de abas pesadas no navegador, o ZeroHub aplica **modo Leve** nas contas do jogo, **limite de FPS**, **modo Ultra leve** nas streams e limpeza periódica de cache.
-  - **Tudo em uma janela organizada:** reúne contas do PokeIdle, Twitch e Kick com sessões isoladas e um painel de recursos para acompanhar o uso de memória em tempo real.
-  - **Menos esforço no dia a dia:** mantém automações, comparações de hunt, resgate de baús e notificações rodando em segundo plano sem poluir o navegador principal.
+| Componente | Média estimada de RAM |
+| --- | --- |
+| **Base do ZeroHub** (app principal, interface, GPU e rede) | ~350 MB a 550 MB |
+| **Por conta do PokeIdle** (modo Leve, limite de FPS) | ~110 MB a 160 MB / conta |
+| **Por live na Twitch ou Kick** (modo Ultra leve) | ~45 MB a 90 MB / live |
+| **Total simultâneo** (4 contas PokeIdle + 8 Twitch + 8 Kick) | **~1,3 GB a 2,2 GB** |
+
+> Os valores variam conforme o hardware, a quantidade de sessões ativas e o uso do modo Ultra leve versus player de vídeo em modo Normal. Oito lives por plataforma é apenas um cenário de referência — não um limite do aplicativo.
+
+### Por que é vantajoso usar o ZeroHub
+
+- **Muito menos RAM do que no navegador comum:** em vez de manter vários perfis e dezenas de abas pesadas abertas, o ZeroHub aplica **modo Leve** nas contas do jogo, **limite de FPS**, **modo Ultra leve** nas lives e limpeza periódica de cache.
+- **Tudo em uma janela organizada:** reúne contas do PokeIdle, Twitch e Kick com sessões isoladas e um painel de recursos para acompanhar o uso de memória em tempo real.
+- **Menos esforço no dia a dia:** mantém automações, comparações de hunt, resgate de baús e notificações rodando em segundo plano sem poluir o navegador principal.
 
 ## Privacidade
 
