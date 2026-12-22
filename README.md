@@ -1,82 +1,103 @@
 <p align="center">
-  <img src="assets/banner.png" alt="ZeroHub — Feito para libertar, nunca limitar." width="960">
+  <img src="assets/presentation/banner.webp" alt="ZeroHub" width="100%">
 </p>
 
-# ZeroHub
+<h1 align="center">Seu universo idle, em um só lugar.</h1>
+<p align="center">
+  Hub desktop gratuito para jogos idle, com <strong>PokeIdle</strong> como foco inicial.<br>
+  Organize contas, acompanhe seu progresso e gerencie suas rotinas sem acumular janelas.
+</p>
+<p align="center"><em>Feito para libertar, nunca limitar.</em></p>
 
-O **ZeroHub** é um aplicativo desktop para **Windows e Linux** com foco em quem joga **PokeIdle** e acompanha canais na Twitch e na Kick. Ele reúne contas, sessões e ferramentas do jogo em uma janela, com uma visão geral do que está ativo.
+<p align="center">
+  <a href="https://github.com/trickmotion/ZeroHub/releases/latest/download/ZeroHub-Setup.exe"><strong>↓ Windows x64</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/trickmotion/ZeroHub/releases/latest"><strong>↓ Linux AppImage</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/trickmotion/ZeroHub/releases">Novidades</a>
+</p>
+<p align="center"><strong>100% gratuito</strong> · Sem assinatura · Windows e Linux</p>
 
-O app é gratuito, mantido por contribuições voluntárias. Todos os usuários têm acesso aos mesmos recursos. Este repositório apresenta o produto e distribui as versões públicas. O código-fonte é proprietário.
+<p align="center">
+  <img src="assets/presentation/abertura.gif" alt="Animação de abertura real do ZeroHub" width="560">
+</p>
 
-## Baixar a versão mais recente
+## Um hub para jogos idle
 
-| Plataforma | Download |
-| --- | --- |
-| **Windows x64** | [Baixar ZeroHub-Setup.exe](https://github.com/trickmotion/ZeroHub/releases/latest/download/ZeroHub-Setup.exe) |
-| **Linux x86_64** | [Abrir a Release mais recente e baixar o AppImage](https://github.com/trickmotion/ZeroHub/releases/latest) |
+ZeroHub nasce para reunir experiências idle em uma única interface, em vez de espalhá-las por janelas e perfis de navegador. A prioridade de desenvolvimento hoje é o [PokeIdle](https://pokeidle.io/), com ferramentas específicas para seu universo. A proposta é expandir o catálogo de jogos ao longo do desenvolvimento.
 
-**Para atualizar no Windows:** feche o ZeroHub, inclusive na bandeja, e use o instalador atual sobre a instalação existente, sem desinstalar. No Linux, dê permissão de execução ao AppImage baixado e abra o novo arquivo.
+| Integração | Situação |
+| :--- | :--- |
+| PokeIdle | Foco atual e principal integração de jogos |
+| Twitch e Kick | Farming e gerenciamento de lives em uma interface dedicada |
+| Outros jogos idle | Expansão futura do catálogo, sem datas anunciadas |
 
-**Se você está na 2.0.0 ou 2.0.1**, faça essa atualização manual uma vez. O aplicativo avisa sobre novas versões a partir da 2.0.2. Se o Setup 2.0.2 oferecer apenas **Abrir ZeroHub**, feche o aplicativo por completo e execute `.ZeroHub-Setup.exe /SILENT` no PowerShell, na pasta onde o arquivo foi baixado.
+## Conheça o PokeIdle no ZeroHub
 
-A desinstalação preserva o perfil local, incluindo sessões e configurações. Por isso, ao reinstalar no mesmo usuário do sistema, o ZeroHub pode abrir com a conta já conectada. Para encerrar o acesso, saia da conta no aplicativo antes de desinstalar.
+| Recurso | O que oferece |
+| :--- | :--- |
+| **Multi-contas** | Gerencie sessões separadas e acompanhe suas contas em uma janela. |
+| **Hunt** | Compare alternativas por XP/h, ouro/h, shiny e fragmentos. |
+| **Captura** | Configure preferências de captura e prioridades. |
+| **Equipe e Depot** | Consulte opções e organize a composição da equipe para PvE e PvP. |
+| **Rotinas diárias** | Centralize as configurações das tarefas recorrentes nas contas escolhidas. |
+| **PvP** | Consulte dados de formações, passivas e posicionamento. |
+| **Mercado e Sniper** | Defina critérios de pesquisa, alertas e limites de acordo com suas preferências. |
 
-## PokeIdle no ZeroHub
+<details>
+<summary><strong>Veja uma prévia do painel Hunt</strong></summary>
 
-| Recurso | O que você pode fazer |
-| --- | --- |
-| **Contas e sessões** | Organizar várias contas, acompanhar quais estão conectadas e alternar entre sessões. |
-| **Hunt** | Comparar previsões por XP/h, ouro/h, shiny ou fragmentos. Os percentuais usam a previsão da hunt atual como referência. A coroa indica a melhor opção comparável na métrica escolhida. |
-| **Auto Captura** | Configurar intervalo de arremesso, prioridade para shiny e regras de uso da melhor pokébola. |
-| **Auto Equipar** | Consultar a equipe e o Depot, escolher critérios de PvE ou PvP e decidir se o app sugere ou aplica trocas. É possível manter Pokémon fixos na equipe. |
-| **Rotinas diárias** | Configurar Auto Prey e o resgate do Passe de Batalha nas contas selecionadas. |
-| **PvP** | Consultar formações, posicionamento, Tier List e passivas. |
-| **Mercado** | Configurar regras do Sniper e da reposição automática separadamente, com escopo por conta. |
+<p align="center">
+  <img src="assets/presentation/hunt-qa.png" alt="Painel Hunt em uma captura de QA com dados de teste" width="820">
+</p>
+<sub>Captura histórica de QA com dados simulados; não é resultado de teste de desempenho nem captura da versão 2.0.5.</sub>
 
-O seletor de contas indica onde um ajuste de automação será aplicado. As regras do jogo e de cada plataforma integrada continuam valendo.
+</details>
 
-## Por que o ZeroHub pede cadastro?
+> Use as integrações de acordo com as regras dos respectivos jogos e plataformas. O ZeroHub é um projeto independente.
 
-A **conta ZeroHub** é usada para entrar no aplicativo e administrar as sessões do próprio ZeroHub. Na tela de entrada, você pode criar uma conta ou entrar com nome de usuário ou e-mail. No Perfil, pode consultar dispositivos e sessões e encerrar o acesso em outros dispositivos.
+## Uma interface que se adapta a você
 
-A conta ZeroHub é separada das contas do **PokeIdle, Twitch e Kick**. Cada integração mantém seu próprio acesso. O cadastro é gratuito.
+<p align="center">
+  <img src="assets/presentation/menu-temas.gif" alt="Gravação real do ZeroHub: temas Escuro, AMOLED e Midnight Blue e navegação entre páginas" width="820">
+</p>
+<p align="center"><sub>Captura real da versão 2.0.5, em uma conta de demonstração.</sub></p>
 
-![Tela de entrada do ZeroHub com acesso à criação de conta](assets/entrada.png)
+- **Visão geral:** contas, atividade, lives e consumo de recursos em um painel.
+- **Farming:** áreas para Twitch e Kick, com modos de reprodução e monitoramento.
+- **Personalização:** temas Escuro, AMOLED e Midnight Blue.
 
-## Desempenho e memória RAM
+## Desempenho sem excesso
 
-O **ZeroHub 2.0.0** foi pensado para rodar múltiplas contas do **PokeIdle** e várias streams da **Twitch** e da **Kick** ao mesmo tempo com baixo impacto na memória. Em um cenário real com **4 contas do PokeIdle em modo Leve + 8 lives na Twitch + 8 lives na Kick (16 lives simultâneas em modo Ultra leve)**, a média de consumo fica distribuída assim:
+O ZeroHub foi concebido para reduzir o peso de manter várias sessões em paralelo. O modo Leve, opções de FPS e modos de reprodução oferecem alternativas para ajustar a experiência ao seu hardware. A interface inclui monitoramento de CPU e memória.
 
-| Componente | Média estimada de RAM |
-| --- | --- |
-| **Base do ZeroHub** (app principal, interface, GPU e rede) | ~350 MB a 550 MB |
-| **Por conta do PokeIdle** (modo Leve, limite de FPS) | ~110 MB a 160 MB / conta |
-| **Por live na Twitch ou Kick** (modo Ultra leve) | ~45 MB a 90 MB / live |
-| **Total simultâneo** (4 contas PokeIdle + 8 Twitch + 8 Kick) | **~1,3 GB a 2,2 GB** |
+Não existe um consumo universal: hardware, quantidade de sessões, jogos e modo de reprodução influenciam o resultado. [Veja os detalhes e o cenário de referência](docs/desempenho.md).
 
-> Os valores variam conforme o hardware, a quantidade de sessões ativas e o uso do modo Ultra leve versus player de vídeo em modo Normal. Oito lives por plataforma é apenas um cenário de referência — não um limite do aplicativo.
+## Comece em minutos
 
-### Por que é vantajoso usar o ZeroHub
+1. Baixe o instalador para Windows ou o AppImage para Linux.
+2. Abra o app e crie a sua conta ZeroHub gratuita.
+3. Adicione o PokeIdle e conecte somente as integrações que deseja usar.
 
-- **Muito menos RAM do que no navegador comum:** em vez de manter vários perfis e dezenas de abas pesadas abertas, o ZeroHub aplica **modo Leve** nas contas do jogo, **limite de FPS**, **modo Ultra leve** nas lives e limpeza periódica de cache.
-- **Tudo em uma janela organizada:** reúne contas do PokeIdle, Twitch e Kick com sessões isoladas e um painel de recursos para acompanhar o uso de memória em tempo real.
-- **Menos esforço no dia a dia:** mantém automações, comparações de hunt, resgate de baús e notificações rodando em segundo plano sem poluir o navegador principal.
+<details>
+<summary><strong>Veja o cadastro</strong></summary>
 
-## Privacidade
+<p align="center">
+  <img src="assets/presentation/cadastro.png" alt="Tela real de cadastro do ZeroHub, com os campos vazios" width="740">
+</p>
 
-- **Conta ZeroHub.** O aplicativo utiliza um serviço de autenticação para cadastro e acesso. O Perfil oferece um comando para copiar em JSON os dados retornados pela exportação da conta.
-- **Sessões das plataformas.** O aplicativo mantém dados locais das integrações, como cookies, caches e sessões. A limpeza pode apagar esses dados e exigir um novo login nas plataformas. O aplicativo mostra o alcance da limpeza antes da confirmação.
+</details>
 
-### Telemetria e diagnósticos na versão 2.0.0
+[Instalação e atualização](docs/instalacao.md) · [Privacidade e segurança](docs/privacidade.md)
 
-| Tipo | Quando o aplicativo envia ou registra | Dados |
-| --- | --- | --- |
-| **Sinal de atividade da sessão** | Ao iniciar e restaurar com sucesso uma sessão ZeroHub de uma conta com cadastro concluído. O app tenta enviá-lo novamente a cada quatro minutos enquanto houver token de sessão. | Versão do aplicativo e plataforma com arquitetura, por exemplo `win32-x64`. A requisição é autenticada com a sessão ZeroHub. |
-| **Relatório remoto de falha** | Nesse mesmo fluxo de restauração, o app pode tentar enviar um relatório de exceções não capturadas ou rejeições de promessas sem tratamento no processo principal. Requer token de sessão e a preferência local de relatórios habilitada. A preferência é desabilitada por padrão. | Tipo de erro, mensagem, rastreamento de pilha, versão do aplicativo e plataforma com arquitetura. O app reduz o tamanho do texto e mascara determinados nomes de usuário em caminhos locais. A requisição é autenticada com a sessão ZeroHub. |
-| **Diagnóstico local** | O app registra o último diagnóstico técnico de certas falhas da interface no dispositivo. Esse registro é separado do relatório remoto. | Tipo de evento, versões do aplicativo, Electron, Chromium e Node.js, plataforma e arquitetura. Esse registro local não inclui mensagem de erro ou rastreamento de pilha. |
+## Gratuito, de verdade
 
-Esta descrição cobre os fluxos identificados no cliente desktop 2.0.0. A análise do cliente confirma os dados que ele prepara e as requisições que tenta fazer. Recebimento, retenção e uso posterior pelo serviço ainda não foram verificados.
+Nenhuma mensalidade. Nenhum plano premium. A manutenção e as melhorias são financiadas por contribuições voluntárias, sem reservar recursos para quem doa.
 
-## Segurança
+Quer apoiar? Abra o card **Apoie o ZeroHub** na página inicial do aplicativo e acesse a opção LivePix. Se preferir colaborar de outra forma, use o [GitHub Issues](https://github.com/trickmotion/ZeroHub/issues) para relatar problemas ou sugerir melhorias.
 
-O ZeroHub usa o armazenamento seguro do Electron para proteger o token de sessão da conta ZeroHub salvo no dispositivo. Alterar senha, encerrar sessões e limpar os dados locais exige confirmação no app. Para atualizar, o cliente verifica a assinatura do manifesto e confere se o instalador corresponde ao arquivo autorizado.
+## Sobre este repositório
+
+Este é o repositório público de apresentação, distribuição e histórico de versões do ZeroHub. O aplicativo tem código-fonte proprietário; o acesso gratuito ao app não equivale a uma licença de código aberto.
+
+<p align="center"><strong>ZeroHub</strong><br><em>Feito para libertar, nunca limitar.</em></p>
