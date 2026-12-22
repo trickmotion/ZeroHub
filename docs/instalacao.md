@@ -10,11 +10,9 @@ Acesse a [release mais recente](https://github.com/trickmotion/ZeroHub/releases/
 
 ## Atualizações
 
-- A partir da versão 2.0.2, o aplicativo conta com fluxo de atualização interno.
-- Versões 2.0.0 e 2.0.1 necessitam de uma atualização manual inicial.
-- No Windows, encerre o app (inclusive o ícone da bandeja) e instale a versão mais recente por cima da anterior.
-- No Linux, execute o novo AppImage.
-- Se, na atualização manual para a 2.0.2, o instalador mostrar somente a opção de abrir o aplicativo, encerre o ZeroHub e execute o arquivo com o argumento `/SILENT` no PowerShell.
+Quando uma nova versão estiver disponível, o ZeroHub exibirá um aviso dentro do aplicativo. Siga as instruções do atualizador integrado para aplicar a atualização. O instalador completo fica disponível nas releases para novas instalações ou reparos.
+
+Os manifestos e os pacotes de atualização que acompanham as releases são utilizados pelo próprio aplicativo.
 
 O perfil local é preservado na desinstalação. Para encerrar sua sessão, faça logout no próprio ZeroHub antes de remover o app.
 
