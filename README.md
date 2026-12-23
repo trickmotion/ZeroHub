@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/presentation/banner.webp" alt="ZeroHub" width="100%">
+  <img src="assets/presentation/banner.png" alt="ZeroHub — Feito para libertar, nunca limitar." width="100%">
 </p>
 
 <h1 align="center">Seu universo idle, em um só lugar.</h1>
