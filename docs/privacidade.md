@@ -8,6 +8,10 @@ As integrações conservam informações de navegação no dispositivo, incluind
 
 O cliente usa o armazenamento seguro do Electron para guardar seu token de sessão. Para as atualizações, valida o manifesto assinado e a correspondência do instalador com o arquivo autorizado. Operações sensíveis exibem confirmações no app.
 
+## Discord Rich Presence
+
+O ZeroHub utiliza a conexão IPC local do Discord desktop para exibir a identidade do aplicativo e o tempo de utilização. A atividade não inclui nomes, senhas, cookies ou tokens das contas dos jogos. A visibilidade depende das preferências de atividade do próprio Discord.
+
 ## Telemetria e diagnóstico
 
 A documentação anterior do cliente (versão 2.0.0) identificou estes fluxos:
