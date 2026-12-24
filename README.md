@@ -13,7 +13,7 @@
 <p align="center">
   <a href="https://github.com/trickmotion/ZeroHub/releases/latest/download/ZeroHub-Setup.exe"><img src="assets/presentation/download-windows.svg" alt="Baixar ZeroHub para Windows x64" height="54"></a>
   &nbsp;
-  <a href="https://github.com/trickmotion/ZeroHub/releases/latest/download/ZeroHub-2.1.0-linux-x86_64.AppImage"><img src="assets/presentation/download-linux.svg" alt="Baixar ZeroHub para Linux x64" height="54"></a>
+  <a href="https://github.com/trickmotion/ZeroHub/releases/latest/download/ZeroHub-2.1.1-linux-x86_64.AppImage"><img src="assets/presentation/download-linux.svg" alt="Baixar ZeroHub para Linux x64" height="54"></a>
 </p>
 <p align="center"><a href="https://github.com/trickmotion/ZeroHub/releases/latest">Última versão</a> · <a href="#ferramentas">Ferramentas</a> · <a href="docs/instalacao.md">Documentação</a> · <a href="https://discord.gg/YBdk8TSHyb">Discord</a></p>
 ---
@@ -89,7 +89,7 @@ O uso de memória varia conforme hardware, quantidade de contas, lives, atividad
 <p align="center"><img src="assets/presentation/cadastro.png" alt="Tela de cadastro do ZeroHub" width="640"></p>
 </details>
 
-Já utiliza a **2.0.5**? A atualização para 2.1.0 poderá ser feita pelo próprio aplicativo.
+Quem já utiliza a versão 2.0.5 ou 2.1.0 pode atualizar pelo próprio aplicativo.
 
 [Instalação e atualização](docs/instalacao.md) · [Privacidade e segurança](docs/privacidade.md) · [Avisos de terceiros](docs/third-party-notices.txt)
 
